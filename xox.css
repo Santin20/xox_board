@@ -1,0 +1,29 @@
+.xox button{
+    background:linear-gradient(120deg,red,blue,green);
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    text-decoration:solid;
+    font-family:cursive;
+    font-size: 30px;
+    cursor: pointer;
+    color: rgb(219, 230, 11);
+    
+}
+.xox:hover{
+    border: 3px solid greenyellow;
+    background: linear-gradient(120deg,rgb(160, 160, 206),rgb(143, 202, 143),rgb(224, 163, 163));
+}
+.xox h1{
+    text-align: center;
+    background-color: rgb(216, 216, 244);
+    color: rgb(7, 139, 159);
+}
+body {
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center; 
+  align-items: center;  
+  background-image: url('img.jpg')   
+}

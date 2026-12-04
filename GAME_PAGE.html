@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+    <HEAD>
+      <link rel="stylesheet" href='xox.css'>
+    <title>XOX-GAME</title></HEAD>
+    <BODY>
+        <div class="xox">
+        <H1>XOX GAME</H1>
+        <form method="post">
+        <button name="but1"  value=1 onclick="main(this)"></button>
+        <button name="but2" value=2 onclick="main(this)"></button>
+        <button name="but3" value=3 onclick="main(this)"></button><BR>
+        <button name="but4" value=4 onclick="main(this)"></button>
+        <button name="but5" value=5 onclick="main(this)"></button>
+        <button name="but6" value=6  onclick="main(this)"></button>
+        <BR>
+        <button name="but7" value=7 onclick="main(this)"></button>
+        <button name="but8" value=8 onclick="main(this)"></button>
+        <button name="but9" value=9 onclick="main(this)"></button></div></form>
+<script>
+ let c=0
+ let values=['','','','','','','','','']
+ function main(btn){
+  
+ if (c%2==0){
+  values[btn.value-1]=" x ";
+  btn.innerText="x";
+  btn.disabled=true;
+  c+=1;
+  console.log(values);
+
+ }
+ else if (c%2==1){
+  btn.innerText="o";
+  btn.disabled=true;
+  values[btn.value-1]=" o ";
+  c+=1;
+
+
+ }
+ if(values[0] !== "" && values[0] === values[1] && values[1] === values[2]){
+  alert(values[0] +'HAS WON THE GAME ')
+  disable()
+ }
+ else  if(values[3] !== "" && values[3] === values[4] && values[4] === values[5]){
+  alert(values[3] +'HAS WON THE GAME ')
+  disable()
+ }
+ else  if(values[6] !== "" && values[6] === values[7] && values[7] === values[8]){
+  alert(values[6] +'HAS WON THE GAME ')
+  disable()
+ }
+ else  if(values[0] !== "" && values[0] === values[3] && values[3] === values[6]){
+  alert(values[0] +'HAS WON THE GAME ')
+  disable()
+ }
+ else  if(values[1] !== "" && values[1] === values[4] && values[4] === values[7]){
+  alert(values[1] +'HAS WON THE GAME ')
+  disable()
+ }
+ else  if(values[2] !== "" && values[2] === values[5] && values[5] === values[8]){
+  alert(values[2] +'HAS WON THE GAME ')
+  disable()
+ }
+ else  if(values[0] !== "" && values[0] === values[4] && values[4] === values[8]){
+  alert(values[0] +'HAS WON THE GAME ')
+  disable()
+ }
+  else  if(values[2] !== "" && values[2] === values[4] && values[4] === values[6]){
+  alert(values[2] +'HAS WON THE GAME ')
+  disable()
+ }}
+ function disable(){
+  let but=[but1,but2,but3,but4,but5,but6,but7,but8,but9]
+  for(let z=0;z<=9;z++){
+  btn.disabled=true;}
+ } 
+</script>
+    </BODY>
+    
+</html>
